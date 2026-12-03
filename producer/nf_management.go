@@ -16,6 +16,9 @@ import (
 	"strconv"
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
+	"github.com/5GC-DEV/openapi-cdac/v2/utils"
+	"github.com/5GC-DEV/util-cdac/httpwrapper"
 	jsonpatch "github.com/evanphx/json-patch/v5"
 	"github.com/go-viper/mapstructure/v2"
 	nrfContext "github.com/omec-project/nrf/context"
@@ -24,9 +27,6 @@ import (
 	"github.com/omec-project/nrf/logger"
 	stats "github.com/omec-project/nrf/metrics"
 	"github.com/omec-project/nrf/util"
-	"github.com/omec-project/openapi/v2/models"
-	"github.com/omec-project/openapi/v2/utils"
-	"github.com/omec-project/util/httpwrapper"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 

@@ -8,8 +8,6 @@ require (
 	github.com/go-viper/mapstructure/v2 v2.5.0
 	github.com/golang-jwt/jwt/v5 v5.3.1
 	github.com/google/uuid v1.6.0
-	github.com/omec-project/openapi/v2 v2.2.4
-	github.com/omec-project/util v1.8.10
 	github.com/prometheus/client_golang v1.24.1
 	github.com/urfave/cli/v3 v3.13.0
 	go.mongodb.org/mongo-driver/v2 v2.9.1
@@ -18,6 +16,8 @@ require (
 )
 
 require (
+	github.com/5GC-DEV/openapi-cdac/v2 v2.0.0-20261202140007-7f6a47b7944a // direct
+	github.com/5GC-DEV/util-cdac v0.5.3 // direct
 	github.com/beorn7/perks v1.0.1 // indirect
 	github.com/bytedance/gopkg v0.1.4 // indirect
 	github.com/bytedance/sonic v1.15.4 // indirect

@@ -9,10 +9,10 @@ import (
 	"strconv"
 	"strings"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
 	"github.com/google/uuid"
 	"github.com/omec-project/nrf/factory"
 	"github.com/omec-project/nrf/logger"
-	"github.com/omec-project/openapi/v2/models"
 )
 
 var NrfNfProfile models.NFProfile

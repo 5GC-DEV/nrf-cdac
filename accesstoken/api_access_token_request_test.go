@@ -15,11 +15,11 @@ import (
 	"testing"
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/Nnrf_AccessToken"
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
 	"github.com/omec-project/nrf/accesstoken"
 	"github.com/omec-project/nrf/factory"
 	"github.com/omec-project/nrf/logger"
-	"github.com/omec-project/openapi/v2/Nnrf_AccessToken"
-	"github.com/omec-project/openapi/v2/models"
 )
 
 func TestAccessTokenRequest(t *testing.T) {

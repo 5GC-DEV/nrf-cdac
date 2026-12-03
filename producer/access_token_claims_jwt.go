@@ -6,8 +6,8 @@ package producer
 import (
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
 	jwt "github.com/golang-jwt/jwt/v5"
-	"github.com/omec-project/openapi/v2/models"
 )
 
 type accessTokenJWTClaims struct {

@@ -15,9 +15,9 @@ import (
 	"testing"
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2"
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
 	"github.com/omec-project/nrf/dbadapter"
-	"github.com/omec-project/openapi/v2"
-	"github.com/omec-project/openapi/v2/models"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 

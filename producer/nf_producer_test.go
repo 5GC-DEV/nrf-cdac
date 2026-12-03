@@ -15,14 +15,14 @@ import (
 	"testing"
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
+	"github.com/5GC-DEV/util-cdac/httpwrapper"
 	"github.com/google/uuid"
 	"github.com/omec-project/nrf/dbadapter"
 	"github.com/omec-project/nrf/factory"
 	"github.com/omec-project/nrf/logger"
 	"github.com/omec-project/nrf/polling"
 	"github.com/omec-project/nrf/producer"
-	"github.com/omec-project/openapi/v2/models"
-	"github.com/omec-project/util/httpwrapper"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 

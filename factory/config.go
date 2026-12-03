@@ -14,8 +14,8 @@ import (
 	"os"
 	"strconv"
 
+	utilLogger "github.com/5GC-DEV/util-cdac/logger"
 	"github.com/omec-project/nrf/logger"
-	utilLogger "github.com/omec-project/util/logger"
 )
 
 const (

@@ -19,6 +19,9 @@ import (
 	"sync"
 	"time"
 
+	"github.com/5GC-DEV/openapi-cdac/v2/models"
+	"github.com/5GC-DEV/openapi-cdac/v2/utils"
+	"github.com/5GC-DEV/util-cdac/httpwrapper"
 	"github.com/go-viper/mapstructure/v2"
 	"github.com/omec-project/nrf/context"
 	"github.com/omec-project/nrf/dbadapter"
@@ -26,9 +29,6 @@ import (
 	"github.com/omec-project/nrf/logger"
 	stats "github.com/omec-project/nrf/metrics"
 	"github.com/omec-project/nrf/util"
-	"github.com/omec-project/openapi/v2/models"
-	"github.com/omec-project/openapi/v2/utils"
-	"github.com/omec-project/util/httpwrapper"
 	"go.mongodb.org/mongo-driver/v2/bson"
 )
 
@@ -70,7 +70,7 @@ const (
 	queryParamSupportedFeatures     = "supported-features"
 	// queryParamRequesterNfInstanceFqdn is the TS 29.510 Query-4 parameter
 	// name, matching the OpenAPI definition used by
-	// github.com/omec-project/openapi/v2's generated NFDiscovery client.
+	// github.com/5GC-DEV/openapi-cdac/v2's generated NFDiscovery client.
 	// This NRF previously matched the misspelled "requester-nfinstance-fqdn"
 	// (missing the hyphen before "instance"), so it silently ignored the
 	// parameter as sent by any spec-compliant client.

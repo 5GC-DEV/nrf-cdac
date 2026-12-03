@@ -13,6 +13,9 @@ import (
 	"syscall"
 	"time"
 
+	openapiLogger "github.com/5GC-DEV/openapi-cdac/v2/logger"
+	"github.com/5GC-DEV/util-cdac/http2_util"
+	utilLogger "github.com/5GC-DEV/util-cdac/logger"
 	"github.com/omec-project/nrf/accesstoken"
 	"github.com/omec-project/nrf/context"
 	"github.com/omec-project/nrf/dbadapter"
@@ -21,9 +24,6 @@ import (
 	"github.com/omec-project/nrf/logger"
 	"github.com/omec-project/nrf/management"
 	"github.com/omec-project/nrf/metrics"
-	openapiLogger "github.com/omec-project/openapi/v2/logger"
-	"github.com/omec-project/util/http2_util"
-	utilLogger "github.com/omec-project/util/logger"
 	"github.com/urfave/cli/v3"
 )
 

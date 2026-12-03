@@ -10,7 +10,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/omec-project/util/mongoapi"
+	"github.com/5GC-DEV/util-cdac/mongoapi"
 )
 
 // subscrCond is the field every whole-subdocument notification filter matches on.
