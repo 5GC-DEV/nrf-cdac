@@ -4,7 +4,7 @@ go 1.24.0
 
 require (
 	github.com/5GC-DEV/openapi-cdac v0.4.3
-	github.com/5GC-DEV/util-cdac v0.4.3
+	github.com/5GC-DEV/util-cdac v0.5.1
 	github.com/antihax/optional v1.0.0
 	github.com/gin-gonic/gin v1.10.1
 	github.com/golang-jwt/jwt/v5 v5.2.2
