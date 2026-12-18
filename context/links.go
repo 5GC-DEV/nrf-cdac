@@ -8,7 +8,7 @@
 
 package context
 
-import "github.com/5GC-DEV/openapi-cdac/models"
+import "github.com/5GC-DEV/openapi-cdac/v2/models"
 
 type Links struct {
 	Item []models.Link `json:"item" bson:"item"`
