@@ -2954,9 +2954,6 @@ func addTaiFilter(queryParameters map[string]*AtomElem, filter bson.M, logicalOp
 		if taiFilter == nil {
 			return
 		}
-		if taiFilter == nil {
-			return
-		}
 		if queryParameters["tai"].negative {
 			taiFilter = negateFieldFilter(taiFilter)
 		}
@@ -3036,9 +3033,6 @@ func addGuamiFilter(queryParameters map[string]*AtomElem, filter bson.M, logical
 					mongoOpElemMatch: guamiBsonM,
 				},
 			}
-		}
-		if guamiFilter == nil {
-			return
 		}
 		if guamiFilter == nil {
 			return
